@@ -5,4 +5,4 @@ Including word list
 
 * Indonesian https://github.com/shuLhan/hunspell-id https://github.com/layangankertas/thes-id
 * Sundanese repo https://github.com/Ilhamkang/Libre-Office-Sunda-Tools covering spellcheck (hunspell-su) and hyphenation 
-* Javanese 
+* Javanese https://github.com/lantip/spell-check-basa-jawa-libreoffice
